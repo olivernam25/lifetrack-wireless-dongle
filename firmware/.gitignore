@@ -1,0 +1,16 @@
+﻿# Build artifacts
+build/
+*.bin
+*.hex
+*.elf
+*.map
+.cache/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# OpenOCD / log temp files
+*.log
