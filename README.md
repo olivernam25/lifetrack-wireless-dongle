@@ -6,7 +6,7 @@
 
 **LIFETRACK Wireless Dongle** is a compact wireless bridge designed to receive live telemetry from wearable medical sensors and stream data reliably to host computers and LIFEHUB telemedicine stations.
 
-> **Note:** Detailed schematics, Altium Designer source files, and Zephyr RTOS firmware source code are kept private for intellectual property protection. This public repository presents the high-level product overview and 2D/3D PCB hardware previews.
+> **Intellectual Property & Access Notice:** Detailed schematics, Altium Designer source files, and Zephyr RTOS firmware source code are proprietary and kept private. To request access to the schematics or source code for licensing, evaluation, or collaboration, please contact **Le Thanh Nam** at **thanhnam25.work@gmail.com**.
 
 ---
 
